@@ -1,0 +1,10 @@
+.grid-row {
+    display: flex;
+}
+.grid-item {
+    background-color: #e0e0e0;
+    padding: 10px;
+    text-align: center;
+    flex: 1;
+    margin: 1px;
+}
